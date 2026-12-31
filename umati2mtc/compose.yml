@@ -56,7 +56,7 @@ services:
       - umati2mtc-net
 
   mtc-agent:
-    image: mtconnect/agent:latest@sha256:f607c14465fd490e8539307ae86a0ca8e531bdc9fb65190a2f118c06be25acfe
+    image: mtconnect/agent:latest@sha256:e1e46271b194b4e27d28601dde93e88dc43ee8e70a90a1251ffefff1622c8564
     container_name: mtc-agent
     volumes:
       - ./Agent:/mtconnect/config
